@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Universidades de México</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #003366;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        .universidad,
+        .card {
+            background-color: white;
+            margin: 20px 0;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 8px rgba(0,0,0,.2);
+        }
+
+        h2 {
+            color: #003366;
+        }
+
+        .universidad img {
+            width: 250px;
+            border-radius: 10px;
+            display: block;
+            margin: 15px auto;
+        }
+
+        /* Galería del acuario */
+        .galeria{
+            display:flex;
+            justify-content:center;
+            gap:20px;
+            flex-wrap:wrap;
+            margin-top:20px;
+        }
+
+        .galeria img{
+            width:300px;
+            height:220px;
+            object-fit:cover;
+            border-radius:10px;
+            box-shadow:0 0 8px rgba(0,0,0,.3);
+            transition:0.3s;
+        }
+
+        .galeria img:hover{
+            transform:scale(1.05);
+        }
+    </style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Universidades de México</h1>
+    <p>Información básica de algunas universidades importantes</p>
+</header>
+
+<section>
+
+    <div class="universidad">
+        <h2>Universidad Autónoma del Estado de México - Unidad Académica Profesional Atlacomulco</h2>
+        <img src="img/uaem_atlacomulco.jpg" alt="UAEM Atlacomulco">
+
+        <p>
+            La Unidad Académica Profesional Atlacomulco pertenece a la Universidad Autónoma del Estado de México y ofrece diversas licenciaturas e ingenierías para la formación de profesionistas comprometidos con el desarrollo de la región.
+        </p>
+    </div>
+
+    <div class="universidad">
+        <h2>Universidad Nacional Autónoma de México (UNAM)</h2>
+
+        <img src="img/unam.jpg" alt="UNAM">
+
+        <p>
+            La Universidad Nacional Autónoma de México es la institución pública de educación superior más importante del país. Destaca por su excelencia académica, investigación científica, cultura y una amplia oferta educativa.
+        </p>
+    </div>
+
+    <div class="universidad">
+        <h2>Instituto Politécnico Nacional (IPN)</h2>
+
+        <img src="img/ipn.jpg" alt="IPN">
+
+        <p>
+            El Instituto Politécnico Nacional es reconocido por su formación en ingeniería, ciencias, medicina y tecnología. Es una de las instituciones educativas con mayor prestigio en México.
+        </p>
+    </div>
+
+    <div class="universidad">
+        <h2>Tecnológico de Monterrey</h2>
+
+        <img src="img/tec_monterrey.jpg" alt="Tecnológico de Monterrey">
+
+        <p>
+            El Tecnológico de Monterrey es una universidad privada de prestigio internacional que ofrece programas académicos innovadores y fomenta el emprendimiento, la investigación y el liderazgo.
+        </p>
+    </div>
+
+    <div class="universidad">
+        <h2>Universidad Intercultural del Estado de México</h2>
+
+        <img src="img/uiem.jpg" alt="UIEM">
+
+        <p>
+            La Universidad Intercultural del Estado de México promueve la educación con enfoque intercultural, fortaleciendo la diversidad lingüística, cultural y el desarrollo de las comunidades indígenas.
+        </p>
+    </div>
+</section>
+
+<section>
+
+    <h2>🐟 Acuario y Ajolotes</h2>
+
+    <div class="card">
+
+        <h3>¿Qué es un acuario?</h3>
+
+        <p>
+            Un acuario es un espacio diseñado para mantener peces, plantas acuáticas y otros organismos marinos o de agua dulce. Además de ser un elemento decorativo, también sirve para la investigación, la educación y la conservación de diversas especies acuáticas.
+        </p>
+
+        <div class="galeria">
+            <img src="img/a.jpg" alt="Acuario">
+            <img src="img/ho.jpg" alt="Acuario 2">
+            <img src="img/hol.jpg" alt="Acuario 3">
+        </div>
+
+    </div>
+
+    <div class="card">
+
+        <h3>El ajolote</h3>
+
+        <p>
+            El ajolote es un anfibio endémico de México que vive principalmente en los canales de Xochimilco. Es conocido mundialmente por su extraordinaria capacidad para regenerar extremidades, órganos e incluso partes de su sistema nervioso.
+        </p>
+        <div class="galeria">
+            <img src="img/mons.jpg" alt="Acuario">
+            <img src="img/mon.jpg" alt="Acuario 2">
+            <img src="img/yp.jpg" alt="Acuario 3">
+        </div>
+
+    </div>
+
+    <div class="card">
+
+        <h3>Importancia del ajolote</h3>
+
+        <p>
+            El ajolote es una especie en peligro de extinción y representa un importante símbolo de la biodiversidad mexicana. Su estudio ha permitido importantes avances científicos en el campo de la medicina regenerativa y la biología.
+        </p>
+
+    </div>
+
+</section>
+
+</body>
+</html>
